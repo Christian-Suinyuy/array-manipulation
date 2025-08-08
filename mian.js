@@ -46,3 +46,5 @@ shoppingList.sort()
 inserting()
 let newList = ['Juice', "Pop"]
 combiningLists()
+
+console.log(shoppingList)
