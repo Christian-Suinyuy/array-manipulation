@@ -1,15 +1,12 @@
 let shoppingList = []
 shoppingList.push("milk", "bread", "Apples")
 
-
-
 function replacing(){
     let newList = []
     shoppingList.forEach(element => {
     if(element === "bread"){
         newList.push( "Banana", "Eggs")
     }
-
     else{
         newList.push(element)
     }
@@ -24,7 +21,6 @@ function findingMilk(){
             value = index
         }
     })
-
     return value
 }
 
@@ -41,12 +37,8 @@ function inserting(){
 
 function combiningLists(){
     shoppingList=shoppingList.concat(newList)
-    console.log(shoppingList)
     shoppingList=shoppingList.concat(newList)
-    console.log(shoppingList)
 }
-
-
 
 replacing()
 console.log(shoppingList.pop(shoppingList.length-1))
@@ -54,4 +46,3 @@ shoppingList.sort()
 inserting()
 let newList = ['Juice', "Pop"]
 combiningLists()
-
